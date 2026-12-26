@@ -305,9 +305,9 @@ def render_hero(profile: dict, theme_name: str) -> str:
   <text x="{status_x + 30}" y="48.5" class="sans" font-size="12" font-weight="500" fill="{t['text_primary']}">{esc(status)}</text>
 
   <!-- Main identity -->
-  <text x="40" y="102" class="sans" font-size="37" font-weight="700" letter-spacing="-0.9" fill="{t['text_primary']}">{esc(profile['name'])}</text>
-  <text x="40" y="128" class="sans" font-size="14.5" font-weight="600" letter-spacing="-0.1" fill="{t['text_secondary']}">{esc(profile.get('headline', ''))}</text>
-  <text x="40" y="149" class="sans" font-size="13" font-weight="400" fill="{t['text_muted']}">{esc(profile['bio'])}</text>
+  <text x="40" y="102" class="sans" font-size="40" font-weight="700" letter-spacing="-0.9" fill="{t['text_primary']}">{esc(profile['name'])}</text>
+  <text x="40" y="128" class="sans" font-size="15.5" font-weight="600" letter-spacing="-0.1" fill="{t['text_secondary']}">{esc(profile.get('headline', ''))}</text>
+  <text x="40" y="150" class="sans" font-size="14" font-weight="400" fill="{t['text_muted']}">{esc(profile['bio'])}</text>
 
   <!-- Subtle metadata bar -->
   <line x1="40" y1="168" x2="800" y2="168" stroke="{t['pill_stroke'][0]}" stroke-opacity="{t['pill_stroke'][1] * 0.65:.2f}" stroke-width="1"/>
@@ -317,16 +317,16 @@ def render_hero(profile: dict, theme_name: str) -> str:
     <path d="M6.5 1C3.9 1 1.8 3.1 1.8 5.7c0 3.5 4.7 8.1 4.7 8.1s4.7-4.6 4.7-8.1C11.2 3.1 9.1 1 6.5 1z"/>
     <circle cx="6.5" cy="5.7" r="1.7"/>
   </g>
-  <text x="60" y="193" class="sans" font-size="12.5" font-weight="500" fill="{t['text_muted']}">{esc(profile['location'])}</text>
+  <text x="60" y="193.5" class="sans" font-size="13.5" font-weight="500" fill="{t['text_muted']}">{esc(profile['location'])}</text>
 
-  <circle cx="200" cy="189" r="1.8" fill="{t['text_muted']}" fill-opacity="0.6"/>
+  <circle cx="210" cy="189" r="1.8" fill="{t['text_muted']}" fill-opacity="0.6"/>
 
   <!-- Campus icon + label -->
-  <g transform="translate(214, 181)" fill="none" stroke="{t['text_muted']}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(224, 181)" fill="none" stroke="{t['text_muted']}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
     <path d="M1 5.5L7 2.5l6 3-6 3-6-3z"/>
     <path d="M3.5 7v3.2c0 .8 1.6 1.8 3.5 1.8s3.5-1 3.5-1.8V7"/>
   </g>
-  <text x="236" y="193" class="sans" font-size="12.5" font-weight="500" fill="{t['text_muted']}">{esc(profile['campus'])}</text>
+  <text x="246" y="193.5" class="sans" font-size="13.5" font-weight="500" fill="{t['text_muted']}">{esc(profile['campus'])}</text>
 
   <!-- Right subtle studio mark -->
   <text x="800" y="193" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="{t['text_muted']}" fill-opacity="0.72">MONOCHROME FROST</text>
@@ -371,18 +371,18 @@ def render_bento_about(profile: dict, theme_name: str) -> str:
     for idx, line in enumerate(profile.get("about_lines", [])[:3]):
         y = 68 + idx * 20
         about_nodes.append(
-            f'<text x="40" y="{y}" class="sans" font-size="13" font-weight="400" fill="{t["text_secondary"]}">{esc(line)}</text>'
+            f'<text x="40" y="{y}" class="sans" font-size="14" font-weight="400" fill="{t["text_secondary"]}">{esc(line)}</text>'
         )
 
     badge_nodes = []
     bx = 40
     for item in profile.get("about_badges", [])[:3]:
-        bw = pill_width(item, min_w=64, pad=18, char_w=6.1)
+        bw = pill_width(item, min_w=64, pad=18, char_w=6.2)
         if bx + bw > 384:
             break
         badge_nodes.append(
             f'<rect x="{bx}" y="130" width="{bw}" height="24" rx="12" fill="url(#{prefix}-pill)" stroke="{t["pill_stroke"][0]}" stroke-opacity="{t["pill_stroke"][1]}" stroke-width="1"/>'
-            f'<text x="{bx + bw / 2:.1f}" y="145.5" text-anchor="middle" class="sans" font-size="10.5" font-weight="550" fill="{t["text_primary"]}">{esc(item)}</text>'
+            f'<text x="{bx + bw / 2:.1f}" y="146" text-anchor="middle" class="sans" font-size="11" font-weight="550" fill="{t["text_primary"]}">{esc(item)}</text>'
         )
         bx += bw + 8
 
@@ -390,18 +390,18 @@ def render_bento_about(profile: dict, theme_name: str) -> str:
     pill_nodes = []
     px = 456
     for item in cb.get("stack", [])[:4]:
-        pw = pill_width(item, min_w=64, pad=20, char_w=6.3)
+        pw = pill_width(item, min_w=64, pad=20, char_w=6.4)
         if px + pw > 800:
             break
         pill_nodes.append(
             f'<rect x="{px}" y="130" width="{pw}" height="24" rx="12" fill="url(#{prefix}-pill)" stroke="{t["pill_stroke"][0]}" stroke-opacity="{t["pill_stroke"][1]}" stroke-width="1"/>'
-            f'<text x="{px + pw / 2:.1f}" y="145.5" text-anchor="middle" class="sans" font-size="10.5" font-weight="500" fill="{t["text_secondary"]}">{esc(item)}</text>'
+            f'<text x="{px + pw / 2:.1f}" y="146" text-anchor="middle" class="sans" font-size="11" font-weight="500" fill="{t["text_secondary"]}">{esc(item)}</text>'
         )
         px += pw + 8
 
     subline = cb.get("subline", "")
     subline_node = (
-        f'<text x="456" y="112" class="sans" font-size="11.5" font-weight="400" fill="{t["text_muted"]}">{esc(subline)}</text>'
+        f'<text x="456" y="112" class="sans" font-size="12" font-weight="400" fill="{t["text_muted"]}">{esc(subline)}</text>'
         if subline
         else ""
     )
@@ -413,16 +413,16 @@ def render_bento_about(profile: dict, theme_name: str) -> str:
   {card_r}
 
   <!-- Left panel: About -->
-  <text x="40" y="38" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="{t['text_muted']}">ABOUT</text>
+  <text x="40" y="38" class="mono" font-size="11" font-weight="600" letter-spacing="1.6" fill="{t['text_muted']}">ABOUT</text>
   {''.join(about_nodes)}
   {''.join(badge_nodes)}
 
   <!-- Right panel: Currently Building -->
-  <text x="456" y="38" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="{t['text_muted']}">CURRENTLY BUILDING</text>
+  <text x="456" y="38" class="mono" font-size="11" font-weight="600" letter-spacing="1.6" fill="{t['text_muted']}">CURRENTLY BUILDING</text>
   <circle cx="794" cy="34" r="5" fill="{t['dot_ring'][0]}" fill-opacity="{t['dot_ring'][1]}"/>
   <circle class="pulse" cx="794" cy="34" r="2.6" fill="{t['dot_live']}"/>
-  <text x="456" y="72" class="sans" font-size="22" font-weight="700" letter-spacing="-0.4" fill="{t['text_primary']}">{esc(cb['name'])}</text>
-  <text x="456" y="94" class="sans" font-size="12.5" font-weight="400" fill="{t['text_secondary']}">{esc(cb['tagline'])}</text>
+  <text x="456" y="72" class="sans" font-size="24" font-weight="700" letter-spacing="-0.4" fill="{t['text_primary']}">{esc(cb['name'])}</text>
+  <text x="456" y="94" class="sans" font-size="13.5" font-weight="400" fill="{t['text_secondary']}">{esc(cb['tagline'])}</text>
   {subline_node}
   {''.join(pill_nodes)}
 </svg>
@@ -470,7 +470,7 @@ def render_tech_stack(profile: dict, theme_name: str) -> str:
             f'<line x1="{px + 18:.1f}" y1="{py + 1:.1f}" x2="{px + pill_w - 18:.1f}" y2="{py + 1:.1f}" '
             f'stroke="url(#{prefix}-top-spec)" stroke-width="0.9"/>'
             f'<circle cx="{dot_x:.1f}" cy="{dot_y:.1f}" r="3.2" fill="{t["accent_dot"]}" fill-opacity="{0.82 - (idx % 3) * 0.18:.2f}"/>'
-            f'<text x="{px + 29:.1f}" y="{py + 22:.1f}" class="sans" font-size="12.5" font-weight="550" fill="{t["text_primary"]}">{esc(label)}</text>'
+            f'<text x="{px + 29:.1f}" y="{py + 22.5:.1f}" class="sans" font-size="13.5" font-weight="550" fill="{t["text_primary"]}">{esc(label)}</text>'
         )
 
     subtitle = profile.get("tech_stack_subtitle", "Cloud · Networking · Backend")
@@ -514,36 +514,36 @@ def render_project_card(project: dict, theme_name: str, idx: int) -> str:
         ],
     )
 
-    lines = textwrap.wrap(project["description"], width=46)[:3]
+    lines = textwrap.wrap(project["description"], width=44)[:3]
     desc_nodes = [
-        f'<text x="{inner_l}" y="{98 + i * 18}" class="sans" font-size="12.5" font-weight="400" fill="{t["text_secondary"]}">{esc(line)}</text>'
+        f'<text x="{inner_l}" y="{98 + i * 18}" class="sans" font-size="13.5" font-weight="400" fill="{t["text_secondary"]}">{esc(line)}</text>'
         for i, line in enumerate(lines)
     ]
 
     lang_label = project["language"]
-    lang_w = pill_width(lang_label, min_w=64, pad=28, char_w=6.8)
+    lang_w = pill_width(lang_label, min_w=64, pad=28, char_w=7.0)
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(project['name'])}">
   {shared_defs(prefix, t, w, h, 24, blur=30)}
   <defs>{clip_def}</defs>
   {card}
 
-  <text x="{inner_l}" y="38" class="mono" font-size="10" font-weight="600" letter-spacing="1.5" fill="{t['text_muted']}">FEATURED PROJECT</text>
+  <text x="{inner_l}" y="38" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="{t['text_muted']}">FEATURED PROJECT</text>
   <!-- Minimal repo icon -->
   <g transform="translate({inner_r - 14}, 26)" fill="none" stroke="{t['text_muted']}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
     <path d="M2 1.5h7.5l3 3V13a1.2 1.2 0 0 1-1.2 1.2H2A1.2 1.2 0 0 1 .8 13V2.7A1.2 1.2 0 0 1 2 1.5z"/>
     <path d="M9.5 1.5v3h3"/>
   </g>
 
-  <text x="{inner_l}" y="71" class="sans" font-size="22" font-weight="700" letter-spacing="-0.4" fill="{t['text_primary']}">{esc(project['name'])}</text>
+  <text x="{inner_l}" y="71" class="sans" font-size="24" font-weight="700" letter-spacing="-0.4" fill="{t['text_primary']}">{esc(project['name'])}</text>
   {''.join(desc_nodes)}
 
   <!-- Language pill -->
   <rect x="{inner_l}" y="144" width="{lang_w}" height="24" rx="12" fill="url(#{prefix}-pill)" stroke="{t['pill_stroke'][0]}" stroke-opacity="{t['pill_stroke'][1]}" stroke-width="1"/>
   <circle cx="{inner_l + 13}" cy="156" r="2.8" fill="{t['accent_dot']}"/>
-  <text x="{inner_l + 23}" y="160" class="sans" font-size="11" font-weight="500" fill="{t['text_secondary']}">{esc(lang_label)}</text>
+  <text x="{inner_l + 23}" y="160.5" class="sans" font-size="11.5" font-weight="500" fill="{t['text_secondary']}">{esc(lang_label)}</text>
 
-  <text x="{inner_r}" y="160" text-anchor="end" class="sans" font-size="12" font-weight="550" fill="{t['text_primary']}">View Repo ↗</text>
+  <text x="{inner_r}" y="160.5" text-anchor="end" class="sans" font-size="12.5" font-weight="550" fill="{t['text_primary']}">View Repo ↗</text>
 </svg>
 """
 
@@ -645,14 +645,14 @@ def render_stats(profile: dict, stats: dict, theme_name: str) -> str:
     start_x = 40
     for i, (label, val) in enumerate(metrics):
         tx = start_x + i * (tile_w + gap)
-        val_size = 24 if len(val) <= 6 else 18
-        val_y = 100 if len(val) <= 6 else 97
+        val_size = 26 if len(val) <= 6 else 20
+        val_y = 102 if len(val) <= 6 else 99
         tile_nodes.append(
             f'<rect x="{tx}" y="54" width="{tile_w}" height="62" rx="16" '
             f'fill="{t["tile_fill"][0]}" fill-opacity="{t["tile_fill"][1]}" '
             f'stroke="{t["tile_stroke"][0]}" stroke-opacity="{t["tile_stroke"][1]}" stroke-width="1"/>'
             f'<line x1="{tx + 16}" y1="55" x2="{tx + tile_w - 16}" y2="55" stroke="url(#{prefix}-top-spec)" stroke-width="0.9"/>'
-            f'<text x="{tx + 16}" y="74" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="{t["text_muted"]}">{esc(label)}</text>'
+            f'<text x="{tx + 16}" y="74" class="mono" font-size="10" font-weight="600" letter-spacing="1.2" fill="{t["text_muted"]}">{esc(label)}</text>'
             f'<text x="{tx + 16}" y="{val_y}" class="sans" font-size="{val_size}" font-weight="700" letter-spacing="-0.4" fill="{t["text_primary"]}">{esc(val)}</text>'
         )
 
@@ -680,9 +680,9 @@ def render_stats(profile: dict, stats: dict, theme_name: str) -> str:
         label_text = f"{name} {pct_str}"
         legend_nodes.append(
             f'<circle cx="{lx + 4:.1f}" cy="160" r="3.5" fill="{color}" stroke="{t["pill_stroke"][0]}" stroke-opacity="{0.25 if theme_name == "light" else 0.15}" stroke-width="0.6"/>'
-            f'<text x="{lx + 13:.1f}" y="164" class="sans" font-size="11" font-weight="500" fill="{t["text_secondary"]}">{esc(label_text)}</text>'
+            f'<text x="{lx + 13:.1f}" y="164" class="sans" font-size="12" font-weight="500" fill="{t["text_secondary"]}">{esc(label_text)}</text>'
         )
-        lx += len(label_text) * 6.5 + 34
+        lx += len(label_text) * 7.0 + 32
 
     source_tag = f"@{profile['username']} · Live stats" if stats.get("live") else f"@{profile['username']} · Cached stats"
 
@@ -694,8 +694,8 @@ def render_stats(profile: dict, stats: dict, theme_name: str) -> str:
   </defs>
   {card}
 
-  <text x="40" y="40" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="{t['text_muted']}">GITHUB OVERVIEW</text>
-  <text x="800" y="40" text-anchor="end" class="sans" font-size="11.5" font-weight="500" fill="{t['text_muted']}">{esc(source_tag)}</text>
+  <text x="40" y="40" class="mono" font-size="11" font-weight="600" letter-spacing="1.6" fill="{t['text_muted']}">GITHUB OVERVIEW</text>
+  <text x="800" y="40" text-anchor="end" class="sans" font-size="12" font-weight="500" fill="{t['text_muted']}">{esc(source_tag)}</text>
 
   {''.join(tile_nodes)}
 
@@ -1020,8 +1020,8 @@ def render_contrib_graph(profile: dict, calendar: dict, theme_name: str) -> str:
   <defs>{clip_def}</defs>
   {card}
 
-  <text x="40" y="68" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="{t['text_muted']}">CONTRIBUTION GRAPH</text>
-  <text x="800" y="68" text-anchor="end" class="sans" font-size="11.5" font-weight="500" fill="{t['text_muted']}">{esc(subtitle)}</text>
+  <text x="40" y="68" class="mono" font-size="11" font-weight="600" letter-spacing="1.6" fill="{t['text_muted']}">CONTRIBUTION GRAPH</text>
+  <text x="800" y="68" text-anchor="end" class="sans" font-size="12.5" font-weight="500" fill="{t['text_muted']}">{esc(subtitle)}</text>
 
   <!-- 53x7 Monochrome Frost contribution dots -->
   <g>
@@ -1029,7 +1029,7 @@ def render_contrib_graph(profile: dict, calendar: dict, theme_name: str) -> str:
   </g>
 
   <!-- Footer -->
-  <text x="40" y="200" class="sans" font-size="11" font-weight="500" fill="{t['text_muted']}">Claude &amp; Tux vibing on your commits</text>
+  <text x="40" y="200" class="sans" font-size="12" font-weight="500" fill="{t['text_muted']}">Claude &amp; Tux vibing on your commits</text>
   <text x="703" y="200" text-anchor="end" class="sans" font-size="10.5" font-weight="500" fill="{t['text_muted']}">Less</text>
   {''.join(legend_sq)}
   <text x="774" y="200" class="sans" font-size="10.5" font-weight="500" fill="{t['text_muted']}">More</text>
@@ -1098,13 +1098,13 @@ def render_cloud_badge(badge: dict, theme_name: str, idx: int) -> str:
   {card}
 
   <text x="{inner_l}" y="34" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="{t['text_muted']}">VERIFIED BADGE · {esc(badge['issuer'])}</text>
-  <text x="{inner_r}" y="34" text-anchor="end" class="sans" font-size="11.5" font-weight="550" fill="{t['text_primary']}">Verify ↗</text>
+  <text x="{inner_r}" y="34" text-anchor="end" class="sans" font-size="12" font-weight="550" fill="{t['text_primary']}">Verify ↗</text>
 
   <rect x="{inner_l}" y="48" width="34" height="34" rx="10" fill="url(#{prefix}-pill)" stroke="{t['pill_stroke'][0]}" stroke-opacity="{t['pill_stroke'][1]}" stroke-width="1"/>
   {cert_icon(badge['id'], t['icon_stroke'], inner_l, 48)}
 
-  <text x="{inner_l + 46}" y="64" class="sans" font-size="16.5" font-weight="700" letter-spacing="-0.3" fill="{t['text_primary']}">{esc(badge['title'])}</text>
-  <text x="{inner_l + 46}" y="82" class="sans" font-size="11.5" font-weight="400" fill="{t['text_secondary']}">{esc(badge['subtitle'])}</text>
+  <text x="{inner_l + 46}" y="64" class="sans" font-size="17.5" font-weight="700" letter-spacing="-0.3" fill="{t['text_primary']}">{esc(badge['title'])}</text>
+  <text x="{inner_l + 46}" y="82.5" class="sans" font-size="12" font-weight="400" fill="{t['text_secondary']}">{esc(badge['subtitle'])}</text>
 </svg>
 """
 
@@ -1149,8 +1149,8 @@ def render_network_certs(certs: list[dict], theme_name: str) -> str:
             f'<text x="{base_x}" y="34" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="{t["text_muted"]}">CERTIFICATION · {esc(cert["issuer"])}</text>'
             f'<rect x="{base_x}" y="48" width="34" height="34" rx="10" fill="url(#{prefix}-pill)" stroke="{t["pill_stroke"][0]}" stroke-opacity="{t["pill_stroke"][1]}" stroke-width="1"/>'
             f'{cert_icon("shield", t["icon_stroke"], base_x, 48)}'
-            f'<text x="{base_x + 46}" y="64" class="sans" font-size="16.5" font-weight="700" letter-spacing="-0.3" fill="{t["text_primary"]}">{esc(cert["title"])}</text>'
-            f'<text x="{base_x + 46}" y="82" class="sans" font-size="11.5" font-weight="400" fill="{t["text_secondary"]}">{esc(cert["subtitle"])}</text>'
+            f'<text x="{base_x + 46}" y="64" class="sans" font-size="17.5" font-weight="700" letter-spacing="-0.3" fill="{t["text_primary"]}">{esc(cert["title"])}</text>'
+            f'<text x="{base_x + 46}" y="82.5" class="sans" font-size="12" font-weight="400" fill="{t["text_secondary"]}">{esc(cert["subtitle"])}</text>'
         )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Networking Certifications">

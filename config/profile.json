@@ -38,7 +38,7 @@
       "id": "learnfl0w",
       "name": "learnfl0w",
       "language": "Python · TS · Terraform",
-      "description": "AI career-mapping platform (FastAPI, Next.js, pgvector) deployed serverless on GCP with Terraform, Docker & GitHub Actions CI/CD.",
+      "description": "AI career-mapping platform (FastAPI, Next.js, pgvector) on serverless GCP with Terraform, Docker & GitHub Actions CI/CD.",
       "url": "https://github.com/fleurdes0ir/learnfl0w"
     },
     {
