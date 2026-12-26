@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="118" viewBox="0 0 420 118" role="img" aria-label="Google Cloud Essentials">
+  
+  <defs>
+    <filter id="badge-gcp-light-shadow" x="-8%" y="-12%" width="116%" height="132%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <filter id="badge-gcp-light-orb-blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <linearGradient id="badge-gcp-light-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.86"/>
+      <stop offset="48%" stop-color="#f8fafc" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="badge-gcp-light-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="46%" stop-color="#cbd5e1" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="badge-gcp-light-top-spec" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#ffffff" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="badge-gcp-light-pill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#f1f5f9" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="badge-gcp-light-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="badge-gcp-light-refract" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    @keyframes floatA {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(18px, -10px); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-14px, 12px); }
+    }
+    @keyframes sheenMove {
+      0% { transform: translateX(-280px) skewX(-18deg); opacity: 0; }
+      12% { opacity: 1; }
+      42% { transform: translateX(1080px) skewX(-18deg); opacity: 0; }
+      100% { transform: translateX(1080px) skewX(-18deg); opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.9; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.88); }
+    }
+    @keyframes pixelGrooveA {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+    @keyframes pixelGrooveB {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.5px); }
+    }
+    @keyframes pixelFloatNote {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.72; }
+      50% { transform: translate(1.5px, -4px); opacity: 1; }
+    }
+    @keyframes pixelFloatPlus {
+      0%, 100% { transform: translateY(0px); opacity: 0.75; }
+      50% { transform: translateY(-4px); opacity: 1; }
+    }
+    .orb-a { animation: floatA 12s ease-in-out infinite; }
+    .orb-b { animation: floatB 15s ease-in-out infinite; }
+    .sheen { animation: sheenMove 9s ease-in-out infinite; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.8s ease-in-out infinite; }
+    .px-claude { animation: pixelGrooveA 1.6s steps(2, end) infinite; }
+    .px-tux { animation: pixelGrooveB 1.8s steps(2, end) 0.45s infinite; }
+    .px-note { animation: pixelFloatNote 2.4s ease-in-out infinite; }
+    .px-plus { animation: pixelFloatPlus 2.2s ease-in-out 0.3s infinite; }
+  </style>
+  <defs><clipPath id="badge-gcp-light-clip"><rect x="12" y="8" width="400" height="102" rx="22"/></clipPath></defs>
+  
+  <g filter="url(#badge-gcp-light-shadow)">
+    <rect x="12" y="8" width="400" height="102" rx="22" fill="#f1f5f9" fill-opacity="0.38"/>
+  </g>
+  <g clip-path="url(#badge-gcp-light-clip)">
+    <g filter="url(#badge-gcp-light-orb-blur)">
+      <circle class="orb-a" cx="86.0" cy="38.0" r="72.0" fill="#cbd5e1" fill-opacity="0.5"/><circle class="orb-b" cx="344.0" cy="96.0" r="68.0" fill="#e2e8f0" fill-opacity="0.72"/>
+    </g>
+    <rect x="12" y="8" width="400" height="102" rx="22" fill="url(#badge-gcp-light-glass)"/>
+    <rect x="12" y="8" width="400" height="53.0" rx="22" fill="url(#badge-gcp-light-refract)"/>
+    <rect class="sheen" x="12" y="-12" width="180" height="142" fill="url(#badge-gcp-light-sheen)"/>
+    <line x1="27.4" y1="9.2" x2="396.6" y2="9.2" stroke="url(#badge-gcp-light-top-spec)" stroke-width="1.2"/>
+  </g>
+  <rect x="12" y="8" width="400" height="102" rx="22" fill="none" stroke="#0f172a" stroke-opacity="0.1" stroke-width="1"/>
+  <rect x="12.6" y="8.6" width="398.8" height="100.8" rx="21.4" fill="none" stroke="url(#badge-gcp-light-rim)" stroke-width="1.25"/>
+
+  <text x="40" y="34" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#64748b">VERIFIED BADGE · GOOGLE CLOUD</text>
+  <text x="384" y="34" text-anchor="end" class="sans" font-size="11.5" font-weight="550" fill="#0f172a">Verify ↗</text>
+
+  <rect x="40" y="48" width="34" height="34" rx="10" fill="url(#badge-gcp-light-pill)" stroke="#0f172a" stroke-opacity="0.11" stroke-width="1"/>
+  <g transform="translate(48.0, 58.0)" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 12.2h8.4a3.4 3.4 0 0 0 .5-6.7A4.8 4.8 0 0 0 4.9 4.7a3.8 3.8 0 0 0 .3 7.5z"/><circle cx="9" cy="8.6" r="1.4"/></g>
+
+  <text x="86" y="64" class="sans" font-size="16.5" font-weight="700" letter-spacing="-0.3" fill="#0f172a">Google Cloud Essentials</text>
+  <text x="86" y="82" class="sans" font-size="11.5" font-weight="400" fill="#334155">Compute Engine · Kubernetes · gcloud CLI</text>
+</svg>

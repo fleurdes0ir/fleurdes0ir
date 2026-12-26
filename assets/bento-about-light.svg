@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="184" viewBox="0 0 840 184" role="img" aria-label="About and Currently Building">
+  
+  <defs>
+    <filter id="bento-light-shadow" x="-8%" y="-12%" width="116%" height="132%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <filter id="bento-light-orb-blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <linearGradient id="bento-light-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.86"/>
+      <stop offset="48%" stop-color="#f8fafc" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="bento-light-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="46%" stop-color="#cbd5e1" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="bento-light-top-spec" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#ffffff" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bento-light-pill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#f1f5f9" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="bento-light-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bento-light-refract" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    @keyframes floatA {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(18px, -10px); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-14px, 12px); }
+    }
+    @keyframes sheenMove {
+      0% { transform: translateX(-280px) skewX(-18deg); opacity: 0; }
+      12% { opacity: 1; }
+      42% { transform: translateX(1080px) skewX(-18deg); opacity: 0; }
+      100% { transform: translateX(1080px) skewX(-18deg); opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.9; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.88); }
+    }
+    @keyframes pixelGrooveA {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+    @keyframes pixelGrooveB {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.5px); }
+    }
+    @keyframes pixelFloatNote {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.72; }
+      50% { transform: translate(1.5px, -4px); opacity: 1; }
+    }
+    @keyframes pixelFloatPlus {
+      0%, 100% { transform: translateY(0px); opacity: 0.75; }
+      50% { transform: translateY(-4px); opacity: 1; }
+    }
+    .orb-a { animation: floatA 12s ease-in-out infinite; }
+    .orb-b { animation: floatB 15s ease-in-out infinite; }
+    .sheen { animation: sheenMove 9s ease-in-out infinite; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.8s ease-in-out infinite; }
+    .px-claude { animation: pixelGrooveA 1.6s steps(2, end) infinite; }
+    .px-tux { animation: pixelGrooveB 1.8s steps(2, end) 0.45s infinite; }
+    .px-note { animation: pixelFloatNote 2.4s ease-in-out infinite; }
+    .px-plus { animation: pixelFloatPlus 2.2s ease-in-out 0.3s infinite; }
+  </style>
+  <defs><clipPath id="bento-light-clip-l"><rect x="12" y="8" width="400" height="168" rx="24"/></clipPath><clipPath id="bento-light-clip-r"><rect x="428" y="8" width="400" height="168" rx="24"/></clipPath></defs>
+  
+  <g filter="url(#bento-light-shadow)">
+    <rect x="12" y="8" width="400" height="168" rx="24" fill="#f1f5f9" fill-opacity="0.38"/>
+  </g>
+  <g clip-path="url(#bento-light-clip-l)">
+    <g filter="url(#bento-light-orb-blur)">
+      <circle class="orb-a" cx="84.0" cy="46.0" r="94.0" fill="#cbd5e1" fill-opacity="0.5"/><circle class="orb-b" cx="350.0" cy="148.0" r="90.0" fill="#e2e8f0" fill-opacity="0.72"/>
+    </g>
+    <rect x="12" y="8" width="400" height="168" rx="24" fill="url(#bento-light-glass)"/>
+    <rect x="12" y="8" width="400" height="87.4" rx="24" fill="url(#bento-light-refract)"/>
+    <rect class="sheen" x="12" y="-12" width="180" height="208" fill="url(#bento-light-sheen)"/>
+    <line x1="28.8" y1="9.2" x2="395.2" y2="9.2" stroke="url(#bento-light-top-spec)" stroke-width="1.2"/>
+  </g>
+  <rect x="12" y="8" width="400" height="168" rx="24" fill="none" stroke="#0f172a" stroke-opacity="0.1" stroke-width="1"/>
+  <rect x="12.6" y="8.6" width="398.8" height="166.8" rx="23.4" fill="none" stroke="url(#bento-light-rim)" stroke-width="1.25"/>
+  
+  <g filter="url(#bento-light-shadow)">
+    <rect x="428" y="8" width="400" height="168" rx="24" fill="#f1f5f9" fill-opacity="0.38"/>
+  </g>
+  <g clip-path="url(#bento-light-clip-r)">
+    <g filter="url(#bento-light-orb-blur)">
+      <circle class="orb-b" cx="510.0" cy="150.0" r="94.0" fill="#e2e8f0" fill-opacity="0.72"/><circle class="orb-a" cx="760.0" cy="42.0" r="96.0" fill="#cbd5e1" fill-opacity="0.5"/>
+    </g>
+    <rect x="428" y="8" width="400" height="168" rx="24" fill="url(#bento-light-glass)"/>
+    <rect x="428" y="8" width="400" height="87.4" rx="24" fill="url(#bento-light-refract)"/>
+    <rect class="sheen" x="428" y="-12" width="180" height="208" fill="url(#bento-light-sheen)"/>
+    <line x1="444.8" y1="9.2" x2="811.2" y2="9.2" stroke="url(#bento-light-top-spec)" stroke-width="1.2"/>
+  </g>
+  <rect x="428" y="8" width="400" height="168" rx="24" fill="none" stroke="#0f172a" stroke-opacity="0.1" stroke-width="1"/>
+  <rect x="428.6" y="8.6" width="398.8" height="166.8" rx="23.4" fill="none" stroke="url(#bento-light-rim)" stroke-width="1.25"/>
+
+  <!-- Left panel: About -->
+  <text x="40" y="38" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#64748b">ABOUT</text>
+  <text x="40" y="68" class="sans" font-size="13" font-weight="400" fill="#334155">Started at the wire level — fiber &amp; FTTH</text><text x="40" y="88" class="sans" font-size="13" font-weight="400" fill="#334155">at PLN Icon Plus, now bridging networking</text><text x="40" y="108" class="sans" font-size="13" font-weight="400" fill="#334155">with Linux, GCP/Terraform &amp; backend craft.</text>
+  <rect x="40" y="130" width="116" height="24" rx="12" fill="url(#bento-light-pill)" stroke="#0f172a" stroke-opacity="0.11" stroke-width="1"/><text x="98.0" y="145.5" text-anchor="middle" class="sans" font-size="10.5" font-weight="550" fill="#0f172a">Ex-PLN Icon Plus</text><rect x="164" y="130" width="103" height="24" rx="12" fill="url(#bento-light-pill)" stroke="#0f172a" stroke-opacity="0.11" stroke-width="1"/><text x="215.5" y="145.5" text-anchor="middle" class="sans" font-size="10.5" font-weight="550" fill="#0f172a">BNSP &amp; Komdigi</text><rect x="275" y="130" width="85" height="24" rx="12" fill="url(#bento-light-pill)" stroke="#0f172a" stroke-opacity="0.11" stroke-width="1"/><text x="317.5" y="145.5" text-anchor="middle" class="sans" font-size="10.5" font-weight="550" fill="#0f172a">HIMTIS #BBH</text>
+
+  <!-- Right panel: Currently Building -->
+  <text x="456" y="38" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#64748b">CURRENTLY BUILDING</text>
+  <circle cx="794" cy="34" r="5" fill="#0f172a" fill-opacity="0.14"/>
+  <circle class="pulse" cx="794" cy="34" r="2.6" fill="#0f172a"/>
+  <text x="456" y="72" class="sans" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#0f172a">learnfl0w</text>
+  <text x="456" y="94" class="sans" font-size="12.5" font-weight="400" fill="#334155">AI career-mapping platform deployed on GCP</text>
+  <text x="456" y="112" class="sans" font-size="11.5" font-weight="400" fill="#64748b">Cloud Run · Cloud SQL · Vertex AI · CI/CD</text>
+  <rect x="456" y="130" width="64" height="24" rx="12" fill="url(#bento-light-pill)" stroke="#0f172a" stroke-opacity="0.11" stroke-width="1"/><text x="488.0" y="145.5" text-anchor="middle" class="sans" font-size="10.5" font-weight="500" fill="#334155">FastAPI</text><rect x="528" y="130" width="64" height="24" rx="12" fill="url(#bento-light-pill)" stroke="#0f172a" stroke-opacity="0.11" stroke-width="1"/><text x="560.0" y="145.5" text-anchor="middle" class="sans" font-size="10.5" font-weight="500" fill="#334155">Next.js</text><rect x="600" y="130" width="77" height="24" rx="12" fill="url(#bento-light-pill)" stroke="#0f172a" stroke-opacity="0.11" stroke-width="1"/><text x="638.5" y="145.5" text-anchor="middle" class="sans" font-size="10.5" font-weight="500" fill="#334155">Terraform</text><rect x="685" y="130" width="70" height="24" rx="12" fill="url(#bento-light-pill)" stroke="#0f172a" stroke-opacity="0.11" stroke-width="1"/><text x="720.0" y="145.5" text-anchor="middle" class="sans" font-size="10.5" font-weight="500" fill="#334155">pgvector</text>
+</svg>

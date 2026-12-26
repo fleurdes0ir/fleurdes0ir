@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="118" viewBox="0 0 420 118" role="img" aria-label="AWS Cloud Foundations">
+  
+  <defs>
+    <filter id="badge-aws-dark-shadow" x="-8%" y="-12%" width="116%" height="132%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.42"/>
+    </filter>
+    <filter id="badge-aws-dark-orb-blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <linearGradient id="badge-aws-dark-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.13"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="badge-aws-dark-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+      <stop offset="46%" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="badge-aws-dark-top-spec" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="78%" stop-color="#ffffff" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="badge-aws-dark-pill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="badge-aws-dark-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="badge-aws-dark-refract" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    @keyframes floatA {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(18px, -10px); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-14px, 12px); }
+    }
+    @keyframes sheenMove {
+      0% { transform: translateX(-280px) skewX(-18deg); opacity: 0; }
+      12% { opacity: 1; }
+      42% { transform: translateX(1080px) skewX(-18deg); opacity: 0; }
+      100% { transform: translateX(1080px) skewX(-18deg); opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.9; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.88); }
+    }
+    @keyframes pixelGrooveA {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+    @keyframes pixelGrooveB {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.5px); }
+    }
+    @keyframes pixelFloatNote {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.72; }
+      50% { transform: translate(1.5px, -4px); opacity: 1; }
+    }
+    @keyframes pixelFloatPlus {
+      0%, 100% { transform: translateY(0px); opacity: 0.75; }
+      50% { transform: translateY(-4px); opacity: 1; }
+    }
+    .orb-a { animation: floatA 12s ease-in-out infinite; }
+    .orb-b { animation: floatB 15s ease-in-out infinite; }
+    .sheen { animation: sheenMove 9s ease-in-out infinite; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.8s ease-in-out infinite; }
+    .px-claude { animation: pixelGrooveA 1.6s steps(2, end) infinite; }
+    .px-tux { animation: pixelGrooveB 1.8s steps(2, end) 0.45s infinite; }
+    .px-note { animation: pixelFloatNote 2.4s ease-in-out infinite; }
+    .px-plus { animation: pixelFloatPlus 2.2s ease-in-out 0.3s infinite; }
+  </style>
+  <defs><clipPath id="badge-aws-dark-clip"><rect x="8" y="8" width="400" height="102" rx="22"/></clipPath></defs>
+  
+  <g filter="url(#badge-aws-dark-shadow)">
+    <rect x="8" y="8" width="400" height="102" rx="22" fill="#161b22" fill-opacity="0.26"/>
+  </g>
+  <g clip-path="url(#badge-aws-dark-clip)">
+    <g filter="url(#badge-aws-dark-orb-blur)">
+      <circle class="orb-a" cx="332.0" cy="38.0" r="72.0" fill="#f1f5f9" fill-opacity="0.14"/><circle class="orb-b" cx="86.0" cy="96.0" r="68.0" fill="#cbd5e1" fill-opacity="0.1"/>
+    </g>
+    <rect x="8" y="8" width="400" height="102" rx="22" fill="url(#badge-aws-dark-glass)"/>
+    <rect x="8" y="8" width="400" height="53.0" rx="22" fill="url(#badge-aws-dark-refract)"/>
+    <rect class="sheen" x="8" y="-12" width="180" height="142" fill="url(#badge-aws-dark-sheen)"/>
+    <line x1="23.4" y1="9.2" x2="392.6" y2="9.2" stroke="url(#badge-aws-dark-top-spec)" stroke-width="1.2"/>
+  </g>
+  <rect x="8" y="8" width="400" height="102" rx="22" fill="none" stroke="#000000" stroke-opacity="0.35" stroke-width="1"/>
+  <rect x="8.6" y="8.6" width="398.8" height="100.8" rx="21.4" fill="none" stroke="url(#badge-aws-dark-rim)" stroke-width="1.25"/>
+
+  <text x="36" y="34" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#94a3b8">VERIFIED BADGE · AWS ACADEMY</text>
+  <text x="380" y="34" text-anchor="end" class="sans" font-size="11.5" font-weight="550" fill="#f8fafc">Verify ↗</text>
+
+  <rect x="36" y="48" width="34" height="34" rx="10" fill="url(#badge-aws-dark-pill)" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1"/>
+  <g transform="translate(44.0, 57.0)" fill="none" stroke="#f1f5f9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 1.6l6.2 3.4v6.8L9 15.2l-6.2-3.4V5L9 1.6z"/><path d="M2.8 5L9 8.4 15.2 5M9 8.4v6.8"/></g>
+
+  <text x="82" y="64" class="sans" font-size="16.5" font-weight="700" letter-spacing="-0.3" fill="#f8fafc">AWS Cloud Foundations</text>
+  <text x="82" y="82" class="sans" font-size="11.5" font-weight="400" fill="#cbd5e1">Core Services · Security · Cloud Architecture</text>
+</svg>

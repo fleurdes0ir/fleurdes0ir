@@ -1,0 +1,104 @@
+{
+  "username": "fleurdes0ir",
+  "name": "Bintang Prawidya",
+  "headline": "Network & Cloud Infrastructure · Linux · Backend",
+  "bio": "romanticizing the life i love...",
+  "location": "South Jakarta, ID",
+  "campus": "Universitas Siber Indonesia",
+  "status": "Open to Intern & Entry-Level",
+  "about_lines": [
+    "Started at the wire level — fiber & FTTH",
+    "at PLN Icon Plus, now bridging networking",
+    "with Linux, GCP/Terraform & backend craft."
+  ],
+  "about_badges": ["Ex-PLN Icon Plus", "BNSP & Komdigi", "HIMTIS #BBH"],
+  "about_footer": "BNSP & Komdigi Certified · HIMTIS #BBH",
+  "currently_building": {
+    "name": "learnfl0w",
+    "tagline": "AI career-mapping platform deployed on GCP",
+    "subline": "Cloud Run · Cloud SQL · Vertex AI · CI/CD",
+    "stack": ["FastAPI", "Next.js", "Terraform", "pgvector"],
+    "url": "https://github.com/fleurdes0ir/learnfl0w"
+  },
+  "tech_stack_subtitle": "Cloud · Networking · Backend",
+  "tech_stack": [
+    "Python",
+    "TypeScript",
+    "Java",
+    "FastAPI",
+    "PostgreSQL",
+    "GCP",
+    "Terraform",
+    "Docker",
+    "Linux / Shell",
+    "Networking"
+  ],
+  "featured_projects": [
+    {
+      "id": "learnfl0w",
+      "name": "learnfl0w",
+      "language": "Python · TS · Terraform",
+      "description": "AI career-mapping platform (FastAPI, Next.js, pgvector) deployed serverless on GCP with Terraform, Docker & GitHub Actions CI/CD.",
+      "url": "https://github.com/fleurdes0ir/learnfl0w"
+    },
+    {
+      "id": "nusabank",
+      "name": "NusaBank-BMS",
+      "language": "Java",
+      "description": "Banking Management System built with clean object-oriented architecture as an OOP final project.",
+      "url": "https://github.com/fleurdes0ir/NusaBank-BMS"
+    }
+  ],
+  "certifications": {
+    "cloud_badges": [
+      {
+        "id": "gcp",
+        "issuer": "GOOGLE CLOUD",
+        "title": "Google Cloud Essentials",
+        "subtitle": "Compute Engine · Kubernetes · gcloud CLI",
+        "url": "https://www.skills.google/public_profiles/d4491ac1-9780-40f7-beb5-35b04e89b011/badges/29721203"
+      },
+      {
+        "id": "aws",
+        "issuer": "AWS ACADEMY",
+        "title": "AWS Cloud Foundations",
+        "subtitle": "Core Services · Security · Cloud Architecture",
+        "url": "https://www.credly.com/badges/8f00ec27-fd8a-4d15-82ba-9fe3972706c5/linked_in_profile"
+      }
+    ],
+    "network_certs": [
+      {
+        "issuer": "BNSP",
+        "title": "KKNI Level II",
+        "subtitle": "Computer & Network Engineering"
+      },
+      {
+        "issuer": "KOMDIGI",
+        "title": "Network Administration",
+        "subtitle": "Foundational & Intermediate"
+      }
+    ]
+  },
+  "social_dock": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "url": "https://github.com/fleurdes0ir"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/abinbin0s"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/bintangprawidya/"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "url": "mailto:pr4widyaa@gmail.com"
+    }
+  ]
+}
