@@ -1173,11 +1173,24 @@ def main() -> None:
     stats = fetch_github_stats(profile["username"], offline=args.offline)
     calendar = fetch_contribution_calendar(profile["username"], offline=args.offline)
 
+    skip_contrib = (
+        calendar.get("totalContributions", 0) == 0
+        and (ASSETS_DIR / "contrib-dark.svg").is_file()
+        and (ASSETS_DIR / "contrib-light.svg").is_file()
+    )
+    if skip_contrib:
+        print(
+            "SKIP: contribution calendar returned 0; preserving existing contrib-*.svg "
+            "(configure PROFILE_TOKEN secret for private profiles)."
+        )
+
     generated = 0
     for theme_name in ("dark", "light"):
         write_svg(f"stats-{theme_name}.svg", render_stats(profile, stats, theme_name))
-        write_svg(f"contrib-{theme_name}.svg", render_contrib_graph(profile, calendar, theme_name))
-        generated += 2
+        generated += 1
+        if not skip_contrib:
+            write_svg(f"contrib-{theme_name}.svg", render_contrib_graph(profile, calendar, theme_name))
+            generated += 1
         if args.stats_only:
             continue
         write_svg(f"hero-{theme_name}.svg", render_hero(profile, theme_name))
