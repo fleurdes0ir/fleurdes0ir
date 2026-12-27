@@ -110,7 +110,7 @@
 
   <rect x="40" y="132" width="760" height="10" rx="5" fill="#0f172a" fill-opacity="0.08"/>
   <g clip-path="url(#stats-light-bar-clip)">
-    <rect x="40.00" y="132" width="264.25" height="10" fill="#0f172a"/><rect x="304.25" y="132" width="225.75" height="10" fill="#334155"/><rect x="530.00" y="132" width="211.76" height="10" fill="#64748b"/><rect x="741.76" y="132" width="37.59" height="10" fill="#94a3b8"/><rect x="779.35" y="132" width="15.41" height="10" fill="#cbd5e1"/><rect x="794.77" y="132" width="5.23" height="10" fill="#e2e8f0"/>
+    <rect x="40.00" y="132" width="264.47" height="10" fill="#0f172a"/><rect x="304.47" y="132" width="225.65" height="10" fill="#334155"/><rect x="530.12" y="132" width="211.67" height="10" fill="#64748b"/><rect x="741.79" y="132" width="37.57" height="10" fill="#94a3b8"/><rect x="779.36" y="132" width="15.41" height="10" fill="#cbd5e1"/><rect x="794.77" y="132" width="5.23" height="10" fill="#e2e8f0"/>
   </g>
   <rect x="40" y="132" width="760" height="10" rx="5" fill="none" stroke="#0f172a" stroke-opacity="0.08" stroke-width="0.7"/>
 
